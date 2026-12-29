@@ -7,7 +7,7 @@ The SDK needs no test-code changes: it instruments the NUnit runner at `dotnet t
 ## Prerequisites
 
 - A BrowserStack account (sign up for a free trial [here](https://www.browserstack.com/users/sign_up))
-- [.NET SDK](https://dotnet.microsoft.com/download) 6.0 or later (8.0 recommended)
+- [.NET SDK](https://dotnet.microsoft.com/download) 8.0 (the project targets net8.0)
 
 ## Setup
 
@@ -50,6 +50,5 @@ dotnet test --filter "Category=sample-local-test"
 
 ## Notes
 
-- The project targets .NET 6, 8, 9 and 10. To run on one version only, add `--framework net8.0` to the commands above.
 - View your test results on the [Automate dashboard](https://automate.browserstack.com/).
 - Understand how many parallel sessions you need with the [Parallel Test Calculator](https://www.browserstack.com/automate/parallel-calculator?ref=github).

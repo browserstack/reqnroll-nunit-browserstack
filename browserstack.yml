@@ -10,7 +10,7 @@ accessKey: YOUR_ACCESS_KEY
 # BrowserStack Reporting
 # ======================
 projectName: BrowserStack Samples
-buildName: browserstack build
+buildName: reqnroll-nunit-browserstack
 buildIdentifier: '#${BUILD_NUMBER}'
 # The C# SDK detects the test framework (Reqnroll on NUnit) from the installed
 # NuGet packages, so no `framework` key is needed here.
