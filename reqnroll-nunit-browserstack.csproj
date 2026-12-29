@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>ReqnrollNunitBrowserStack</RootNamespace>
+    <AssemblyName>ReqnrollNunitBrowserStack</AssemblyName>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- BrowserStack SDK test adapter: instruments the NUnit runner and routes the
+         Selenium driver to BrowserStack using browserstack.yml. -->
+    <PackageReference Include="BrowserStack.TestAdapter" Version="0.*" />
+
+    <!-- Test platform + NUnit runner -->
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.1.0" />
+    <PackageReference Include="NUnit" Version="3.14.0" />
+    <PackageReference Include="NUnit3TestAdapter" Version="4.6.0" />
+
+    <!-- Selenium automation client -->
+    <PackageReference Include="Selenium.WebDriver" Version="4.27.0" />
+
+    <!-- Reqnroll BDD on the NUnit runner -->
+    <PackageReference Include="Reqnroll" Version="2.3.0" />
+    <PackageReference Include="Reqnroll.NUnit" Version="2.3.0" />
+    <PackageReference Include="Reqnroll.Tools.MsBuild.Generation" Version="2.3.0" />
+  </ItemGroup>
+
+</Project>
